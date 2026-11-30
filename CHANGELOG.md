@@ -1,3 +1,9 @@
+## 3.0.17 (2026-11-30)
+
+### 📦 Dependencies
+
+- **deps:** update dependency dompurify to ^3.4.18 ([#1164](https://github.com/pplancq/svg-tools/pull/1164))
+
 ## 3.0.16 (2026-10-16)
 
 ### 📦 Dependencies
