@@ -51,7 +51,7 @@
     "storybook": "^10.6.8",
     "storybook-react-rsbuild": "^3.6.4",
     "stylelint": "^17.16.0",
-    "stylelint-prettier": "^5.0.3",
+    "stylelint-prettier": "^5.1.0",
     "typescript": "~6.0.3"
   },
   "prettier": "@pplancq/prettier-config",
