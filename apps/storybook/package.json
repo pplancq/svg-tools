@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "@pplancq/eslint-config": "^7.0.0",
-    "@pplancq/prettier-config": "^5.0.4",
+    "@pplancq/prettier-config": "^5.0.5",
     "@pplancq/stylelint-config": "^6.1.8",
     "@rsbuild/core": "^2.2.14",
     "@rsbuild/plugin-react": "^2.1.1",
