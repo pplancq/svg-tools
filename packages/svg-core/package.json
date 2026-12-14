@@ -62,6 +62,6 @@
     "*": "prettier --check --ignore-unknown"
   },
   "dependencies": {
-    "dompurify": "^3.5.0"
+    "dompurify": "^3.5.1"
   }
 }
