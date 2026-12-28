@@ -38,7 +38,7 @@
     "@storybook/addon-onboarding": "^10.6.11",
     "@storybook/react": "^10.6.11",
     "@types/node": "^24.19.5",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "concurrently": "^10.0.7",
     "eslint": "^10.15.0",
