@@ -47,7 +47,7 @@
     "prettier": "^3.10.1",
     "react-docgen-typescript": "^2.4.0",
     "remark-gfm": "^4.0.1",
-    "sass-embedded": "^1.108.2",
+    "sass-embedded": "^1.109.0",
     "storybook": "^10.6.11",
     "storybook-react-rsbuild": "^3.6.4",
     "stylelint": "^17.16.0",
