@@ -34,9 +34,9 @@
     "apps/*"
   ],
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
+    "@commitlint/cli": "^21.3.0",
     "@nx/js": "^24.1.1",
-    "@pplancq/commitlint-config": "^4.0.12",
+    "@pplancq/commitlint-config": "^4.0.13",
     "@pplancq/nx-release-plugin": "^2.0.0",
     "husky": "^9.1.7",
     "lint-staged": "^17.7.0",
