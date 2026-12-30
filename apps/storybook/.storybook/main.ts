@@ -30,6 +30,11 @@ const config: StorybookConfig = {
   core: {
     disableTelemetry: true,
   },
+  storySorts: [
+    {
+      order: ["Welcome", "svg-core", ["Getting Started"], "svg-react", ["Getting Started"], "Changelog"],
+    },
+  ],
   framework: "storybook-react-rsbuild",
   rsbuildFinal: (rsbuildConfig) => mergeRsbuildConfig(rsbuildConfig, {}),
   typescript: {
