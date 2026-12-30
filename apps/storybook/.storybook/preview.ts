@@ -20,11 +20,6 @@ const preview: Preview = {
         date: /Date$/i,
       },
     },
-    options: {
-      storySort: {
-        order: ["Welcome", "svg-react", ["Getting Started", "ChangeLog"], "svg-core", ["Getting Started", "ChangeLog"]],
-      },
-    },
   },
   tags: ["!autodocs"],
 };
